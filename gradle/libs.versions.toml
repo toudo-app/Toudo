@@ -1,0 +1,110 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.0.21"
+coreKtx = "1.17.0"
+datastoreTink = "1.1.1"
+datastoreVersion = "1.2.1"
+hiltAndroid = "2.57.1"
+hiltAndroidCompiler = "2.57.1"
+activityCompose = "1.12.4"
+composeBom = "2024.09.00"
+javaxInject = "1"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+appcompat = "1.7.1"
+material = "1.12.0"
+activity = "1.10.1"
+constraintlayout = "2.2.1"
+lifecycleRuntimeKtx = "2.8.4"
+firebaseBom = "33.1.2"
+googleServices = "4.5.0"
+constraintLayout = "2.1.4"
+navigationCompose = "2.7.7"
+navVersion = "2.7.7"
+retrofitVersion = "2.10.0"
+gsonVersion = "3.0.0"
+okHttpVersion = "4.12.0"
+glideVersion = "4.14.2"
+securityCrypto = "1.1.0"
+coroutinesVersion = "1.8.1"
+mapsVersion = "19.0.0"
+placesVersion = "5.0.0"
+kotlinBomVersion = "1.8.0"
+secretsGradlePlugin = "2.0.1"
+ksp = "2.0.21-1.0.27"
+fragmentKtx = "1.5.5"
+datastore = "1.1.7"
+tinkAndroid = "1.20.0"
+workmanager = "2.8.1"
+room = "2.8.0"
+hilt = "2.57.1"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+androidx-datastore-tink = { module = "androidx.datastore:datastore-tink", version.ref = "datastoreTink" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
+dagger-hilt-android-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hiltAndroidCompiler" }
+datastore = { module = "androidx.datastore:datastore", version.ref = "datastoreVersion" }
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hiltAndroid" }
+javax-inject = { module = "javax.inject:javax.inject", version.ref = "javaxInject" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom"}
+firebase-analytics = { group ="com.google.firebase", name = "firebase-analytics-ktx"}
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth-ktx"}
+firebase-ktx = { group = "com.google.firebase", name = "firebase-firestore-ktx" }
+firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging"}
+google-play-services-auth = { group = "com.google.android.gms", name = "play-services-auth" , version.ref = "googleServices"}
+androidx-constraintLayout = { group = "androidx.constraintlayout", name = "constraintLyout", version.ref = "constraintLayout"}
+androidx-navigation-dynamic-features-fragment-ktx = { group = "androidx.navigation", name = "navigation-dynamic-features-fragment", version.ref = "navVersion" }
+coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref= "coroutinesVersion" }
+coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref= "coroutinesVersion" }
+retrofit2 = { group = "com.squareup.retrofit2", name = "retrofit", version.ref ="retrofitVersion" }
+retrofit2-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref ="gsonVersion" }
+okHttp3 = { group = "com.squareup.okhttp3", name ="okhttp", version.ref = "okHttpVersion" }
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glideVersion" }
+glide-compiler = { group = "com.github.bumptech.glide", name = "compiler", version.ref = "glideVersion" }
+androidx-security-crypto = { group = "androidx.security", name = "security-crypto", version.ref = "securityCrypto" }
+google-play-services-maps = { group ="com.google.android.gms", name ="play-services-maps", version.ref="mapsVersion" }
+google-places = { group = "com.google.android.libraries.places", name = "places", version.ref = "placesVersion" }
+kotlin-bom = { group = "org.jetbrains.kotlin", name = "kotlin-bom", version.ref = "kotlinBomVersion" }
+secrets-gradle = { group = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin", name = "secrets-gradle-plugin", version.ref = "secretsGradlePlugin" }
+androidx-fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragmentKtx" }
+androidx-datastore = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+androidx-work = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "workmanager" }
+androidx-room = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-paging = { group = "androidx.room", name = "room-paging", version.ref = "room" }
+androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navVersion" }
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navVersion" }
+tink-android = { module = "com.google.crypto.tink:tink-android", version.ref = "tinkAndroid" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+google-services = { id ="com.google.gms.google-services", version.ref = "googleServices"}
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin"}
+kotlin-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+dagger-hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+google-secrets = { id = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin" }
+

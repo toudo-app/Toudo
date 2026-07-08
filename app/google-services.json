@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1023401834617",
+    "project_id": "toudo-18b74",
+    "storage_bucket": "toudo-18b74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023401834617:android:5d033ba121bc3f0689bca8",
+        "android_client_info": {
+          "package_name": "com.toudo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQ_8jG3nOd_O_eBPZFyK8PiF2sKH3vRJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
