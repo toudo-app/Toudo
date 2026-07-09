@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.data"
+    namespace = "com.toudo.core.data"
     compileSdk = 36
 
     defaultConfig {

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="password_hint">Password</string>
+
+    //General
+    <string name="okay">Okay</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="age_max">Age (Max)</string>
+    <string name="ethnicity_race">Ethnicity/Race</string>
+
+    //Health Care Provider types
+<!--    <string name="acupuncturist">Acupuncturist</string>-->
+<!--    <string name="audiologist">Audiologist</string>-->
+<!--    <string name="chiropodist">Chiropodist</string>-->
+<!--    <string name="chiropractor">Chiropractor</string>-->
+<!--    <string name="dental_hygienist">Dental Hygienist</string>-->
+<!--    <string name="dental_technologist">Dental Technologist</string>-->
+<!--    <string name="dentist">Dentist</string>-->
+<!--    <string name="denturist">Denturist</string>-->
+<!--    <string name="dietitian">Dietitian</string>-->
+<!--    <string name="homeopath">Homeopath</string>-->
+<!--    <string name="kinesiologist">Kinesiologist</string>-->
+<!--    <string name="massage_therapist">Massage Therapist</string>-->
+<!--    <string name="medical_laboratory_technologist">Medical Laboratory Technologist</string>-->
+<!--    <string name="medical_radiation_technologist">Medical Radiation Technologist</string>-->
+<!--    <string name="midwife">Midwife</string>-->
+<!--    <string name="naturopath">Naturopath</string>-->
+<!--    <string name="nurse">Nurse</string>-->
+<!--    <string name="occupational_therapist">Occupational Therapist</string>-->
+<!--    <string name="optician">Optician</string>-->
+<!--    <string name="optometrist">Optometrist</string>-->
+<!--    <string name="personal_support_worker">Personal Support Worker</string>-->
+<!--    <string name="pharmacist">Pharmacist</string>-->
+<!--    <string name="pharmacy_technician">Pharmacy Technician</string>-->
+<!--    <string name="physician">Physician</string>-->
+<!--    <string name="physiotherapist">Physiotherapist</string>-->
+<!--    <string name="podiatrist">Podiatrist</string>-->
+<!--    <string name="psychologist">Psychologist</string>-->
+<!--    <string name="psychotherapist">Psychotherapist</string>-->
+<!--    <string name="respiratory_therapist">Respiratory Therapist</string>-->
+<!--    <string name="sonographer">Sonographer</string>-->
+<!--    <string name="speech_language_pathologist">Speech Language Pathologist</string>-->
+<!--    <string name="traditional_chinese_medicine_practitioner">Traditional Chinese Medicine Practitioner</string>-->
+<!--    <string name="veterinarian">Veterinarian</string>-->
+</resources>

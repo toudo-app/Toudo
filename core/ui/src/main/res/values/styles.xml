@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Toudo.Custom.BottomSheetDialog" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="android:backgroundDimAmount">0</item>
+        <item name="bottomSheetStyle">@style/ToudoBottomSheetDialogFragment</item>
+    </style>
+
+    <style name="ToudoBottomSheetDialogFragment" parent="Theme.Design.Light.BottomSheetDialog">
+        <!--        <item name="bottomSheetStyle">@style/AppModalStyle</item>-->
+    </style>
+
+    <!-- Custom TextInputLayout + TextInputEditText -->
+    <style name="Toudo.Custom.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense" >
+        <item name="boxStrokeColor">@drawable/text_input_layout_box_stroke_colour</item>
+        <item name="boxStrokeWidthFocused">4dp</item>
+        <item name="boxCornerRadiusTopEnd">5dp</item>
+        <item name="boxCornerRadiusTopStart">5dp</item>
+        <item name="boxCornerRadiusBottomStart">5dp</item>
+        <item name="boxCornerRadiusBottomEnd">5dp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="hintTextColor">@color/light_grey</item>
+        <item name="hintTextAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="errorEnabled">true</item>
+        <item name="errorTextColor">@color/error</item>
+        <item name="boxStrokeErrorColor">@color/error</item>
+    </style>
+
+    <style name="Toudo.Custom.TextInputLayout.Auth" parent="Toudo.Custom.TextInputLayout">
+        <item name="boxBackgroundColor">@color/textinputlayout_background_auth</item>
+        <item name="boxStrokeWidth">3dp</item>
+        <item name="hintTextColor">@color/black</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="Toudo.Custom.Password.TextInputEditText" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="android:inputType">textPassword</item>
+        <item name="android:hint">@string/password_hint</item>
+    </style>
+
+    <style name="Toudo.Custom.TextInputLayout.SearchBox" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxStrokeColor">@color/black</item>
+        <item name="boxBackgroundColor">@color/white</item>
+        <item name="hintTextColor">@color/light_grey</item>
+        <item name="android:layout_width">150dp</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Toudo.Custom.AutoCompleteTextView" parent="Widget.Material3.AutoCompleteTextView.OutlinedBox.Dense">
+        <item name="android:layout_width">150dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textAppearance">?attr/textAppearanceBody1</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!--    Custom Slider style-->
+    <style name="Toudo.Custom.Slider" parent="Widget.MaterialComponents.Slider">
+        <item name="thumbColor">@color/white</item>
+        <item name="trackColorActive">@color/black</item>
+        <item name="trackColorInactive">@color/light_grey</item>
+        <item name="trackHeight">6dp</item>
+        <item name="tickVisible">false</item>
+    </style>
+
+    <!--  Custom Fab  -->
+    <style name="Toudo.Custom.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!--  Custom Checkbox  -->
+    <style name="Toudo.Custom.CheckBox" parent="Widget.AppCompat.CompoundButton.CheckBox">
+        <item name="android:buttonTint">@color/black</item>
+    </style>
+
+    <!-- Text Styling -->
+    <style name="Toudo.Custom.Text.Title" parent="TextAppearance.AppCompat.Title">
+        <item name="android:fontFamily">@font/avenir_next_demi</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="Toudo.Custom.Text.SubTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Subtitle">
+        <item name="android:fontFamily">@font/avenir_next_demi</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="Toudo.Custom.Text.Body_large" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:fontFamily">@font/avenir_next_regular</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Toudo.Custom.Text.Body_medium" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:fontFamily">@font/avenir_next_regular</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Toudo.Custom.Text.Body_small" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:fontFamily">@font/avenir_next_regular</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="Toudo.Custom.Text.Bold" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:fontFamily">@font/avenir_next_demi</item>
+    </style>
+
+    <style name="Toudo.Custom.Text.Regular" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:fontFamily">@font/avenir_next_regular</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    //Permissions
+    <string name="permission_request_title_generic">Permission Required</string>
+    <string name="permission_rationale_audio">This permission is required in order to be able to record audio as an attachment media in messages to your physician</string>
+    <string name="permission_rationale_location">This permission is required in order to be able find physicians in your local area</string>
+    <string name="permission_rationale_camera">This permission is required in order to be able to live video chat with a physician or record video as an attachment media in messages to your physician</string>
+
+    <string name="okay">Okay</string>
+</resources>

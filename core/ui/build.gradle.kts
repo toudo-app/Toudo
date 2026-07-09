@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.ui"
+    namespace = "com.toudo.core.ui"
     compileSdk = 36
 
     defaultConfig {
@@ -35,6 +35,7 @@ android {
 dependencies {
 
     implementation(project(":core:domain"))
+    implementation(project(":core:navigation"))
     implementation(project(":core:utils"))
 
     // navigation

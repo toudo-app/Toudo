@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.auth"
+    namespace = "com.toudo.feature.auth"
     compileSdk = 36
 
     defaultConfig {

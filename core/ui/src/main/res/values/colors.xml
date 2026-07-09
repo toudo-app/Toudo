@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+<!--  Brand theme colours  -->
+    <color name="primary">#1b73b0</color>
+    <color name="primary_light">#3eacc5</color>
+    <color name="primary_extra_light">#93e3f5</color>
+    <color name="primary_dark">#1974b1</color>
+    <color name="primary_extra_dark">#192d57</color>
+    <color name="secondary">#965679</color>
+    <color name="secondary_light">#966156</color>
+    <color name="secondary_extra_light">#bd9188</color>
+    <color name="secondary_dark">#5c0744</color>
+    <color name="secondary_extra_dark">#3d002c</color>
+    <color name="tertiary">#13a895</color>
+    <color name="tertiary_light">#39cebb</color>
+    <color name="tertiary_extra_light">#a8f5eb</color>
+    <color name="tertiary_dark">#2d7a77</color>
+    <color name="tertiary_extra_dark">#285250</color>
+    <color name="quaternary">#f9ac78</color>
+    <color name="quaternary_light">#ecb38d</color>
+    <color name="quaternary_extra_light">#fbd2b7</color>
+    <color name="quaternary_dark">#eb9358</color>
+    <color name="quaternary_extra_dark">#c7723a</color>
+
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+
+    <color name="light_grey">#dcdbdb</color>
+    <color name="medium_grey">#696969</color>
+    <color name="dark_grey">#3d3d3d</color>
+    <color name="extra_dark_grey">#262626</color>
+    <color name="textinputlayout_background_auth">#CCffffff</color>
+
+    <color name="card_item_background">#eee</color>
+
+    <color name="error">#bf0000</color>
+</resources>

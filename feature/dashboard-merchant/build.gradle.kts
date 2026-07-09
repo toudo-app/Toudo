@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.dashboard.merchant"
+    namespace = "com.toudo.feature.dashboard.merchant"
     compileSdk = 36
 
     defaultConfig {

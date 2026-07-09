@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.onboarding"
+    namespace = "com.toudo.feature.onboarding"
     compileSdk = 36
 
     defaultConfig {

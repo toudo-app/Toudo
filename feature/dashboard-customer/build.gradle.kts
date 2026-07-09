@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.dashboard.customer"
+    namespace = "com.toudo.feature.dashboard.customer"
     compileSdk = 36
 
     defaultConfig {

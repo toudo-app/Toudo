@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    <attr name="toudoAuthHeader" format="reference" />-->
+    <!--    <attr name="toudoAuthTextInputLayout" format="reference" />-->
+    <!--    <attr name="toudoAuthTextInputLayout.password" format="reference" />-->
+    <!--    <attr name="toudoAuthTextInputEdittext.password" format="reference" />-->
+
+    <attr name="Toudo.Header" format="reference" />
+    <attr name="Toudo.Custom.TextInputLayout" format="reference" />
+    <attr name="Toudo.Custom.TextInputLayout.Auth" format="reference" />
+    <attr name="Toudo.Password.TextInputLayout" format="reference" />
+    <attr name="Toudo.Password.TextInputEditText" format="reference" />
+
+    <attr name="primary_blue" format="reference" />
+
+    <attr name="ToudoFrontDoorTextInputLayout" format="reference"/>
+</resources>

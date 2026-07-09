@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.toudo.network"
+    namespace = "com.toudo.core.network"
     compileSdk = 36
 
     defaultConfig {
