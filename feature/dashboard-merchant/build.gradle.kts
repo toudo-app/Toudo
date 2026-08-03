@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.google.secrets)
     alias(libs.plugins.kotlin.ksp)
     alias(libs.plugins.dagger.hilt)
@@ -39,6 +40,7 @@ android {
     }
     buildFeatures {
         buildConfig = true
+        compose = true
     }
 }
 
@@ -56,10 +58,8 @@ secrets {
 
 dependencies {
 
-    implementation(project(":core:data"))
     implementation(project(":core:domain"))
-    implementation(project(":core:local"))
-    implementation(project(":core:network"))
+    implementation(project(":core:navigation"))
     implementation(project(":core:ui"))
     implementation(project(":core:utils"))
 
@@ -78,12 +78,9 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
-
-    // navigation
-    implementation(libs.androidx.navigation.fragment.ktx)
-    implementation(libs.androidx.navigation.ui.ktx)
-    implementation(libs.androidx.navigation.dynamic.features.fragment.ktx)
-    implementation(libs.androidx.fragment.ktx)
+    implementation(libs.androidx.navigation.compose)
+    debugImplementation(libs.androidx.compose.ui.tooling)
+    debugImplementation(libs.androidx.compose.ui.test.manifest)
 
     // google maps SDK
     implementation(libs.google.play.services.maps)

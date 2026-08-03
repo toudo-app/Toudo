@@ -2,11 +2,11 @@
 <resources>
     <string name="app_name">Toudo</string>
     <string name="label_front_door_fragment_logo">Toudo Logo</string>
-    <string name="label_front_door_fragment">Front Door Fragment</string>
-    <string name="label_sign_up_fragment">Sign Up Fragment</string>
-    <string name="label_sign_up_user_type_selection_fragment">User Type Selection Fragment</string>
+<!--    <string name="label_front_door_fragment">Front Door Fragment</string>-->
+<!--    <string name="label_sign_up_fragment">Sign Up Fragment</string>-->
+<!--    <string name="label_sign_up_user_type_selection_fragment">User Type Selection Fragment</string>-->
 
-    <string name="user_type_hint">Select User Type</string>
+    <string name="user_type_hint">User Type</string>
     <string name="email_hint">Email</string>
     <string name="phone_number_hint">Phone Number</string>
     <string name="password_hint">Password</string>
@@ -15,12 +15,19 @@
     <string name="date_of_birth_hint">Date of Birth</string>
     <string name="sex_hint">Sex</string>
 
-    <string name="invalid_email_format">This is not a valid email format. Please revise</string>
+    <string name="invalid_email_format">Invalid email format</string>
+    <string name="invalid_email_format_message">This is not a valid email format. Please revise</string>
+    <string name="log_in">Log In</string>
     <string name="sign_in">Sign In</string>
+    <string name="user_sign_up">User Sign Up</string>
     <string name="back_to_sign_in">Already a member? Sign in <u><b>Here</b></u></string>
-    <string name="sign_up_message">Not a member? Sign up <u><b>Here</b></u></string>
-    <string name="sign_up_header">Patient Sign Up</string>
+    <string name="sign_up_message">"Not a member? Sign up "</string>
+    <string name="sign_up_header">New User Sign Up</string>
     <string name="sign_up_missing_info_warning">You are missing the following information: %s</string>
+    <string name="create_account">Create Account</string>
+
+    <string name="hide_password">Hide Password</string>
+    <string name="show_password">Show Password</string>
 
     <string name="button_continue">Continue</string>
 

@@ -11,9 +11,9 @@ import javax.inject.Singleton
 
 @Singleton
 class CustomerApiDataService @Inject constructor(
-    private val customerAppointmentsRequest: ICustomerAppointmentsApi,
-    private val customerInboxMessagesRequest: ICustomerInboxMessagesApi,
-    private val customerNotificationsRequest: ICustomerNotificationsApi
+    private val customerAppointmentsRequest: ICustomerAppointmentsApiService,
+    private val customerInboxMessagesRequest: ICustomerInboxMessagesApiService,
+    private val customerNotificationsRequest: ICustomerNotificationsApiService
 ) : ICustomerApiService {
 
     override suspend fun getAppointmentsListData(): DataResult<List<Appointment>> =

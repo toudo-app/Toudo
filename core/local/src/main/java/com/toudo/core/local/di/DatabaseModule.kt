@@ -12,7 +12,6 @@ import com.toudo.core.local.data.room.INotificationsLocalDataSource
 import com.toudo.core.local.data.room.message.MessageEntityDAO
 import com.toudo.core.local.data.room.notification.NotificationEntityDAO
 import com.toudo.core.local.data.room.user.UserEntityDAO
-import com.toudo.core.local.data.sharedprefs.SharedPrefsStorage
 import com.toudo.core.utils.ToudoLogger
 import dagger.Binds
 import dagger.Module
@@ -28,10 +27,6 @@ import javax.inject.Singleton
 abstract class DatabaseModule {
 
     companion object {
-        @Provides
-        @Singleton
-        fun provideSharedPrefsStorage(@ApplicationContext appContext: Context) =
-            SharedPrefsStorage(appContext)
 
         @Provides
         @Singleton

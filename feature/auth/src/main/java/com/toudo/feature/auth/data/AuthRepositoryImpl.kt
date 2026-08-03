@@ -2,8 +2,8 @@ package com.toudo.feature.auth.data
 
 import com.toudo.core.domain.model.BaseUser
 import com.toudo.core.domain.model.DataResult
-import com.toudo.core.network.data.firebase.IFirebaseAuthService
-import com.toudo.feature.auth.domain.repository.IAuthRepository
+import com.toudo.feature.auth.domain.IFirebaseAuthService
+import com.toudo.feature.auth.domain.IAuthRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import javax.inject.Inject

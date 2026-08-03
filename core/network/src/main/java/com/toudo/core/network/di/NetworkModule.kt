@@ -5,8 +5,10 @@ import com.google.gson.GsonBuilder
 import com.google.gson.Strictness
 import com.toudo.core.domain.firebase.IFcmTokenManager
 import com.toudo.core.network.data.FcmTokenManagerImpl
-import com.toudo.core.network.data.firebase.IFirebaseAuthService
-import com.toudo.core.network.data.firebase.FirebaseAuthServiceImpl
+import com.toudo.core.network.data.firebase.FirestoreDataServiceImpl
+import com.toudo.core.network.data.firebase.FirestoreUserServiceImpl
+import com.toudo.core.network.data.firebase.IFirestoreDataService
+import com.toudo.core.network.data.firebase.IFirestoreUserService
 import com.toudo.core.network.data.model.NetworkConstants
 import com.toudo.core.network.data.rest.TempDummyApiService
 import dagger.Binds
@@ -58,5 +60,9 @@ abstract class NetworkModule {
 
     @Binds
     @Singleton
-    abstract fun bindFirebaseAuthService(firebaseAuthServiceImpl: FirebaseAuthServiceImpl): IFirebaseAuthService
+    abstract fun bindFirestoreUserService(firestoreUserServiceImpl: FirestoreUserServiceImpl): IFirestoreUserService
+
+    @Binds
+    @Singleton
+    abstract fun bindFirestoreDataApiService(firestoreDataApiImpl: FirestoreDataServiceImpl): IFirestoreDataService
 }

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uri_scheme" translatable="false">com.toudo.app</string>
+    <!--    <string name="uri_signin" translatable="false">crave://entpay.awl.auth.iap/authdtc/signin</string>-->
+    <!--    <string name="uri_bdu" translatable="false">crave://entpay.awl.auth.iap/authbdu/signin</string>-->
+    <!--    <string name="uri_frontdoor" translatable="false">crave://entpay.awl.auth.iap/frontdoor</string>-->
+    <!--    <string name="uri_subscribe" translatable="false">crave://entpay.awl.auth.iap/subscribe</string>-->
+    <!--    <string name="uri_manage" translatable="false">crave://entpay.awl.auth.iap/manage</string>-->
+    <!--    <string name="uri_restore" translatable="false">crave://entpay.awl.auth.iap/restore</string>-->
+</resources>

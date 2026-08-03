@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.ksp)
+    alias(libs.plugins.dagger.hilt)
 }
 
 android {
@@ -42,6 +44,16 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
+
+    // encrypted shared preferences
+    implementation(libs.androidx.security.crypto)
+
+    // gson parsing
+    implementation(libs.retrofit2.converter.gson)
+
+    // hilt
+    implementation(libs.hilt.android)
+    ksp(libs.dagger.hilt.android.compiler)
 
     // inject annotation
     implementation(libs.javax.inject)

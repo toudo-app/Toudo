@@ -2,7 +2,7 @@ package com.toudo.core.domain.model
 
 sealed class DataResult<out T> {
     data class Success<T>(val data: T) : DataResult<T>()
-    data class Error<T>(val data: T? = null, val exception: Exception, val message: String? = null) : DataResult<Nothing>()
+    data class Error<T>(val data: T? = null, val exception: Exception? = null, val message: String? = null) : DataResult<Nothing>()
 }
 
 inline fun <T, R> DataResult<T>.map(transform: (T) -> R): DataResult<R> {

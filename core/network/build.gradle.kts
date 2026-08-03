@@ -38,6 +38,7 @@ dependencies {
 
     implementation(project(":core:local"))
     implementation(project(":core:domain"))
+    implementation(project(":core:ui"))
     implementation(project(":core:utils"))
 
     implementation(libs.androidx.core.ktx)
@@ -49,6 +50,10 @@ dependencies {
     implementation(libs.firebase.analytics)
     implementation(libs.firebase.auth)
     implementation(libs.firebase.ktx)
+    implementation(libs.firebase.messaging)
+
+    // WorkManager Kotlin + Coroutines
+    implementation(libs.androidx.work)
 
     // retrofit
     implementation(libs.retrofit2)

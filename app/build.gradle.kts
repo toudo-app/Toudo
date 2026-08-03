@@ -50,6 +50,7 @@ dependencies {
     implementation(project(":core:data"))
     implementation(project(":core:domain"))
     implementation(project(":core:local"))
+    implementation(project(":core:navigation"))
     implementation(project(":core:network"))
     implementation(project(":core:ui"))
     implementation(project(":core:utils"))
@@ -69,23 +70,16 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
+    implementation(libs.androidx.navigation.compose)
 
     // Firebase
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.analytics)
-    implementation(libs.firebase.messaging)
 
     // hilt
     implementation(libs.hilt.android)
     ksp(libs.dagger.hilt.android.compiler)
 //    implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
-
-    // navigation
-    implementation(libs.androidx.navigation.fragment.ktx)
-    implementation(libs.androidx.navigation.ui.ktx)
-    implementation(libs.androidx.navigation.dynamic.features.fragment.ktx)
-    implementation(libs.androidx.fragment.ktx)
-    implementation(libs.androidx.navigation.compose)
 
     // WorkManager Kotlin + Coroutines
     implementation(libs.androidx.work)

@@ -18,7 +18,9 @@ activity = "1.10.1"
 constraintlayout = "2.2.1"
 lifecycleRuntimeKtx = "2.8.4"
 firebaseBom = "33.1.2"
-googleServices = "4.5.0"
+googleServices = "4.4.2"
+#googleAuthServices = "4.4.2"
+googleAuthServices = "21.5.1"
 constraintLayout = "2.1.4"
 navigationCompose = "2.7.7"
 navVersion = "2.7.7"
@@ -39,6 +41,8 @@ tinkAndroid = "1.20.0"
 workmanager = "2.8.1"
 room = "2.8.0"
 hilt = "2.57.1"
+hiltNavigationCompose = "1.2.0"
+material3 = "1.4.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -59,6 +63,7 @@ androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 
 androidx-datastore-tink = { module = "androidx.datastore:datastore-tink", version.ref = "datastoreTink" }
+androidx-hilt-navigation = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
 androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
 dagger-hilt-android-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hiltAndroidCompiler" }
 datastore = { module = "androidx.datastore:datastore", version.ref = "datastoreVersion" }
@@ -71,7 +76,7 @@ firebase-analytics = { group ="com.google.firebase", name = "firebase-analytics-
 firebase-auth = { group = "com.google.firebase", name = "firebase-auth-ktx"}
 firebase-ktx = { group = "com.google.firebase", name = "firebase-firestore-ktx" }
 firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging"}
-google-play-services-auth = { group = "com.google.android.gms", name = "play-services-auth" , version.ref = "googleServices"}
+google-play-services-auth = { group = "com.google.android.gms", name = "play-services-auth" , version.ref = "googleAuthServices"}
 androidx-constraintLayout = { group = "androidx.constraintlayout", name = "constraintLyout", version.ref = "constraintLayout"}
 androidx-navigation-dynamic-features-fragment-ktx = { group = "androidx.navigation", name = "navigation-dynamic-features-fragment", version.ref = "navVersion" }
 coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref= "coroutinesVersion" }
@@ -96,6 +101,7 @@ androidx-room-paging = { group = "androidx.room", name = "room-paging", version.
 androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navVersion" }
 androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navVersion" }
 tink-android = { module = "com.google.crypto.tink:tink-android", version.ref = "tinkAndroid" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

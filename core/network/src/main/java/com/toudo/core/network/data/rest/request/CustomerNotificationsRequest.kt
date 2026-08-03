@@ -3,7 +3,7 @@ package com.toudo.core.network.data.rest.request
 import com.toudo.core.domain.model.DataResult
 import com.toudo.core.domain.model.Notification
 import com.toudo.core.domain.model.NotificationType
-import com.toudo.core.network.data.rest.ICustomerNotificationsApi
+import com.toudo.core.network.data.rest.ICustomerNotificationsApiService
 import com.toudo.core.network.data.rest.TempDummyApiService
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
@@ -14,7 +14,7 @@ import javax.inject.Singleton
 @Singleton
 class CustomerNotificationsRequest @Inject constructor(
     tempDummyApiService: TempDummyApiService
-): ICustomerNotificationsApi {
+): ICustomerNotificationsApiService {
 
     //    suspend fun retrieveNotificationsListData(documentId: String): HashMap<String, Any> {
     override suspend fun getNotificationsList(): DataResult<List<Notification>> {

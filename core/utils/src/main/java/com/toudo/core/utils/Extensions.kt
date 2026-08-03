@@ -10,6 +10,9 @@ fun Editable.validateIfTextQualifiesEmailPattern(): Boolean =
     !Patterns.EMAIL_ADDRESS.matcher(this).matches()
             && this.isNotEmpty()
 
+fun String.validateIfTextQualifiesEmailPattern(): Boolean =
+    Patterns.EMAIL_ADDRESS.matcher(this).matches()
+
 fun Address.getFullAddressWithNewLine(): String =
     "${this.streetNameNumber} \n${this.city}, ${this.region} \n${this.residenceCode}"
 

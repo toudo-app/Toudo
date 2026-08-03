@@ -3,7 +3,7 @@ package com.toudo.core.network.data.rest.request
 import com.toudo.core.domain.model.BaseUser
 import com.toudo.core.domain.model.DataResult
 import com.toudo.core.domain.model.Message
-import com.toudo.core.network.data.rest.ICustomerInboxMessagesApi
+import com.toudo.core.network.data.rest.ICustomerInboxMessagesApiService
 import com.toudo.core.network.data.rest.TempDummyApiService
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
@@ -14,7 +14,7 @@ import javax.inject.Singleton
 @Singleton
 class CustomerInboxMessagesRequest@Inject constructor(
     tempDummyApiService: TempDummyApiService
-): ICustomerInboxMessagesApi {
+): ICustomerInboxMessagesApiService {
     override suspend fun saveInboxMessages(messagesList: List<Message>) {
         TODO("Not yet implemented")
     }

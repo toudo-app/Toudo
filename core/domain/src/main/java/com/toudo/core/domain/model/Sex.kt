@@ -9,6 +9,8 @@ enum class Sex(val value: String){
         fun fromValue(value: String): Sex = when(value) {
             BackendConstants.SEX_MALE      -> MALE
             BackendConstants.SEX_FEMALE    -> FEMALE
+            "male"                         -> MALE
+            "female"                       -> FEMALE
             else                        -> throw IllegalArgumentException()
         }
     }

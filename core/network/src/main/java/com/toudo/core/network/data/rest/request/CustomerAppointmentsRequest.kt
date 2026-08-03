@@ -4,7 +4,7 @@ import com.toudo.core.domain.model.Appointment
 import com.toudo.core.domain.model.AppointmentStatus
 import com.toudo.core.domain.model.BaseUser
 import com.toudo.core.domain.model.DataResult
-import com.toudo.core.network.data.rest.ICustomerAppointmentsApi
+import com.toudo.core.network.data.rest.ICustomerAppointmentsApiService
 import com.toudo.core.network.data.rest.TempDummyApiService
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
@@ -15,7 +15,7 @@ import javax.inject.Singleton
 @Singleton
 class CustomerAppointmentsRequest @Inject constructor(
     tempDummyApiService: TempDummyApiService
-): ICustomerAppointmentsApi {
+): ICustomerAppointmentsApiService {
 
     //    suspend fun retrieveAppoinmentsListData(documentId: String): HashMap<String, Any> {
     override suspend fun getAppointmentsList(): DataResult<List<Appointment>> {

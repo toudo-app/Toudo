@@ -7,13 +7,15 @@ package com.toudo.core.domain.model
 //       up to domain layer. implement mapper function in core:ui
 enum class UserType(val value: String) {
 
-    USTP_CUSTOMER(BackendConstants.USTP_CUSTOMER),
-    USTP_MERCHANT(BackendConstants.USTP_MERCHANT);
+    CUSTOMER(BackendConstants.USTP_CUSTOMER),
+    MERCHANT(BackendConstants.USTP_MERCHANT);
 
     companion object {
         fun fromValue(value: String): UserType = when(value) {
-            BackendConstants.USTP_CUSTOMER     ->  USTP_CUSTOMER
-            BackendConstants.USTP_MERCHANT     ->  USTP_MERCHANT
+            BackendConstants.USTP_CUSTOMER     ->  CUSTOMER
+            BackendConstants.USTP_MERCHANT     ->  MERCHANT
+            "customer"                         ->  CUSTOMER
+            "merchant"                         ->  MERCHANT
             else                            ->  throw IllegalArgumentException()
         }
     }

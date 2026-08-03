@@ -2,7 +2,7 @@ package com.toudo.core.ui
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.toudo.core.domain.sharedpreferences.ISharedPreferences
+import com.toudo.core.domain.sharedpreferences.ISessionRepository
 import com.toudo.core.domain.model.DataResult
 import com.toudo.core.domain.model.Permission
 import com.toudo.core.utils.PermissionManager
@@ -14,7 +14,7 @@ import javax.inject.Inject
 abstract class AbstractToudoBaseActivity(): AppCompatActivity() {
 
     @Inject
-    protected lateinit var sharedPrefs: ISharedPreferences
+    protected lateinit var sessionRepository: ISessionRepository
     @Inject
     protected lateinit var permissionManager: PermissionManager
 
@@ -25,12 +25,12 @@ abstract class AbstractToudoBaseActivity(): AppCompatActivity() {
 
     protected fun setCurrentNetworkDataSyncedDateTime(dateTime: Long) {
         CoroutineScope(Dispatchers.Main).launch {
-            sharedPrefs.setNetworkLastSyncedDateTimeWithLocal(System.currentTimeMillis())
+            sessionRepository.setNetworkLastSyncedDateTime(System.currentTimeMillis())
         }
     }
 
     protected suspend fun getLatestNetworkDataSyncedDateTime(): Long? {
-        return when(val lastSynced = sharedPrefs.getNetworkLastSyncedDateTimeWithLocal()) {
+        return when(val lastSynced = sessionRepository.getNetworkLastSyncedDateTime()) {
             is DataResult.Success<Long> -> lastSynced.data
             is DataResult.Error<*> -> null
         }
@@ -51,7 +51,7 @@ abstract class AbstractToudoBaseActivity(): AppCompatActivity() {
 
     protected fun clearSharedPrefs() {
         CoroutineScope(Dispatchers.Main).launch {
-            sharedPrefs?.clearSharedPrefs()
+            sessionRepository?.clearSharedPrefs()
         }
     }
 }
